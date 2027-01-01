@@ -1,8 +1,8 @@
 <img src="assets/banner.svg" alt="ENG Wasim Rafat Moammar — Computer Systems Engineer | Full-Stack Web Developer" width="100%">
 
-![About Me: Computer Systems Engineer and Full-Stack Web Developer building complete Arabic web platforms with Laravel](assets/about-light.svg#gh-light-mode-only)![About Me: Computer Systems Engineer and Full-Stack Web Developer building complete Arabic web platforms with Laravel](assets/about-dark.svg#gh-dark-mode-only)
+![About Me: Computer Systems Engineer and Full-Stack Web Developer building complete Arabic web platforms with Laravel](assets/about-v8.svg)
 
-![Technical Stack](assets/stack-light.svg#gh-light-mode-only)![Technical Stack](assets/stack-dark.svg#gh-dark-mode-only)
+![Technical Stack](assets/stack-v8.svg)
 
 <div align="center">
 
@@ -10,14 +10,14 @@
 
 </div>
 
-![GitHub Stats: 10 Public Repositories, PHP Top Language, Laravel Main Framework, Full-Stack Backend + Frontend](assets/stats-light.svg#gh-light-mode-only)![GitHub Stats: 10 Public Repositories, PHP Top Language, Laravel Main Framework, Full-Stack Backend + Frontend](assets/stats-dark.svg#gh-dark-mode-only)
+![GitHub Stats: 10 Public Repositories, PHP Top Language, Laravel Main Framework, Full-Stack Backend + Frontend](assets/stats-v8.svg)
 
-[![Featured Projects: Itqan — منصة إتقان, a complete Arabic educational platform built with Laravel](assets/featured-light-v6.svg#gh-light-mode-only)](https://github.com/w6sim?tab=repositories#gh-light-mode-only)[![Featured Projects: Itqan — منصة إتقان, a complete Arabic educational platform built with Laravel](assets/featured-dark-v6.svg#gh-dark-mode-only)](https://github.com/w6sim?tab=repositories#gh-dark-mode-only)
+[![Featured Projects: Itqan — منصة إتقان, a complete Arabic educational platform built with Laravel](assets/featured-v8.svg)](https://github.com/w6sim?tab=repositories)
 
-![Connect With Me](assets/connect-light.svg#gh-light-mode-only)![Connect With Me](assets/connect-dark.svg#gh-dark-mode-only)
+![Connect With Me](assets/connect-v8.svg)
 
 <div align="center">
 
-[![wasimmoammar@gmail.com](assets/btn-email-light-v6.svg#gh-light-mode-only)](mailto:wasimmoammar@gmail.com#gh-light-mode-only)[![wasimmoammar@gmail.com](assets/btn-email-dark-v6.svg#gh-dark-mode-only)](mailto:wasimmoammar@gmail.com#gh-dark-mode-only) [![Facebook: waseem.r.moammar](assets/btn-facebook-light-v6.svg#gh-light-mode-only)](https://www.facebook.com/waseem.r.moammar/#gh-light-mode-only)[![Facebook: waseem.r.moammar](assets/btn-facebook-dark-v6.svg#gh-dark-mode-only)](https://www.facebook.com/waseem.r.moammar/#gh-dark-mode-only) [![Instagram: @w6___sem](assets/btn-instagram-light-v6.svg#gh-light-mode-only)](https://www.instagram.com/w6___sem/?hl=ar#gh-light-mode-only)[![Instagram: @w6___sem](assets/btn-instagram-dark-v6.svg#gh-dark-mode-only)](https://www.instagram.com/w6___sem/?hl=ar#gh-dark-mode-only)
+[![wasimmoammar@gmail.com](assets/btn-email-v8.svg)](mailto:wasimmoammar@gmail.com) [![Facebook: waseem.r.moammar](assets/btn-facebook-v8.svg)](https://www.facebook.com/waseem.r.moammar/) [![Instagram: @w6___sem](assets/btn-instagram-v8.svg)](https://www.instagram.com/w6___sem/?hl=ar)
 
 </div>
