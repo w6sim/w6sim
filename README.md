@@ -8,7 +8,7 @@
 
 <img src="assets/stats-dark.svg#gh-dark-mode-only" alt="GitHub Stats: 10 Public Repositories, PHP Top Language, Laravel Main Framework, Full-Stack Backend + Frontend" width="100%"><img src="assets/stats-light.svg#gh-light-mode-only" alt="GitHub Stats: 10 Public Repositories, PHP Top Language, Laravel Main Framework, Full-Stack Backend + Frontend" width="100%">
 
-[![Featured Project: Itqan — مركز إتقان, a complete Arabic training-centre platform built with Laravel](assets/featured-dark.svg#gh-dark-mode-only)](https://github.com/w6sim?tab=repositories)[![Featured Project: Itqan — مركز إتقان, a complete Arabic training-centre platform built with Laravel](assets/featured-light.svg#gh-light-mode-only)](https://github.com/w6sim?tab=repositories)
+[![Featured Projects: Itqan — مركز إتقان, a complete Arabic training-centre platform built with Laravel](assets/featured-dark.svg#gh-dark-mode-only)](https://github.com/w6sim?tab=repositories)[![Featured Projects: Itqan — مركز إتقان, a complete Arabic training-centre platform built with Laravel](assets/featured-light.svg#gh-light-mode-only)](https://github.com/w6sim?tab=repositories)
 
 <img src="assets/connect-dark.svg#gh-dark-mode-only" alt="Connect With Me" width="100%"><img src="assets/connect-light.svg#gh-light-mode-only" alt="Connect With Me" width="100%">
 
