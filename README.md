@@ -1,10 +1,8 @@
 <img src="assets/banner.svg" alt="ENG Wasim Rafat Moammar — Computer Systems Engineer | Full-Stack Web Developer" width="100%">
 
-## About Me
+![About Me: Computer Systems Engineer and Full-Stack Web Developer building complete Arabic web platforms with Laravel](assets/about-light.svg#gh-light-mode-only)![About Me: Computer Systems Engineer and Full-Stack Web Developer building complete Arabic web platforms with Laravel](assets/about-dark.svg#gh-dark-mode-only)
 
-Computer Systems Engineer and Full-Stack Web Developer. I build complete Arabic web platforms with **Laravel** — from database design and server-side security to calm, responsive interfaces that work on phone, tablet and laptop.
-
-## Technical Stack
+![Technical Stack](assets/stack-light.svg#gh-light-mode-only)![Technical Stack](assets/stack-dark.svg#gh-dark-mode-only)
 
 <div align="center">
 
@@ -12,20 +10,11 @@ Computer Systems Engineer and Full-Stack Web Developer. I build complete Arabic 
 
 </div>
 
-## GitHub Stats
+![GitHub Stats: 10 Public Repositories, PHP Top Language, Laravel Main Framework, Full-Stack Backend + Frontend](assets/stats-light.svg#gh-light-mode-only)![GitHub Stats: 10 Public Repositories, PHP Top Language, Laravel Main Framework, Full-Stack Backend + Frontend](assets/stats-dark.svg#gh-dark-mode-only)
 
-| **10** — Public Repositories | **PHP** — Top Language |
-| :---: | :---: |
-| **Laravel** — Main Framework | **Full-Stack** — Backend + Frontend |
+[![Featured Projects: Itqan — منصة إتقان, a complete Arabic educational platform built with Laravel](assets/featured-light.svg#gh-light-mode-only)](https://github.com/w6sim?tab=repositories#gh-light-mode-only)[![Featured Projects: Itqan — منصة إتقان, a complete Arabic educational platform built with Laravel](assets/featured-dark.svg#gh-dark-mode-only)](https://github.com/w6sim?tab=repositories#gh-dark-mode-only)
 
-## Featured Projects
-
-| Project | Description |
-| --- | --- |
-| **Itqan — منصة إتقان** | A complete Arabic educational platform built with Laravel: student, engineer, HR and admin dashboards, Moodle-style learning, online exams, attendance, fees and payments, certificates with QR verification, complaints and Excel reports — secured server-side with 2FA and role permissions.<br><sub>PHP · Laravel · MySQL · Blade · JavaScript</sub> |
-| **ecommerce-website · blog · portfolio-rtl** | Store, blog and RTL portfolio projects — plus admin-hub, exam system and more in [my repositories](https://github.com/w6sim?tab=repositories). |
-
-## Connect With Me
+![Connect With Me](assets/connect-light.svg#gh-light-mode-only)![Connect With Me](assets/connect-dark.svg#gh-dark-mode-only)
 
 <div align="center">
 
