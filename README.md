@@ -4,7 +4,11 @@
 
 <img src="assets/stack-panel-v5.svg" alt="Technical Stack" width="100%">
 
-&nbsp;&nbsp;&nbsp;&nbsp;![Laravel](https://img.shields.io/badge/Laravel-B02A1E?style=flat-square&logo=laravel&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-4F5D95?style=flat-square&logo=php&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-0A4D68?style=flat-square&logo=mysql&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-2e7d5b?style=flat-square&logo=javascript&logoColor=white) ![Vue.js](https://img.shields.io/badge/Vue.js-3a9a6b?style=flat-square&logo=vuedotjs&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-C1440E?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1D5FA8?style=flat-square&logo=css3&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0E7490?style=flat-square&logo=tailwindcss&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-5B3A8E?style=flat-square&logo=bootstrap&logoColor=white) ![Git](https://img.shields.io/badge/Git-8C3A22?style=flat-square&logo=git&logoColor=white)
+<div align="center">
+
+<img alt="Laravel" src="https://img.shields.io/badge/Laravel-B02A1E?style=flat-square&logo=laravel&logoColor=white"> <img alt="PHP" src="https://img.shields.io/badge/PHP-4F5D95?style=flat-square&logo=php&logoColor=white"> <img alt="MySQL" src="https://img.shields.io/badge/MySQL-0A4D68?style=flat-square&logo=mysql&logoColor=white"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-2e7d5b?style=flat-square&logo=javascript&logoColor=white"> <img alt="Vue.js" src="https://img.shields.io/badge/Vue.js-3a9a6b?style=flat-square&logo=vuedotjs&logoColor=white"> <img alt="HTML5" src="https://img.shields.io/badge/HTML5-C1440E?style=flat-square&logo=html5&logoColor=white"> <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1D5FA8?style=flat-square&logo=css3&logoColor=white"> <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-0E7490?style=flat-square&logo=tailwindcss&logoColor=white"> <img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-5B3A8E?style=flat-square&logo=bootstrap&logoColor=white"> <img alt="Git" src="https://img.shields.io/badge/Git-8C3A22?style=flat-square&logo=git&logoColor=white">
+
+</div>
 
 <img src="assets/stats-panel-v5.svg" alt="GitHub Stats: 10 Public Repositories, PHP Top Language, Laravel Main Framework, Full-Stack Backend + Frontend" width="100%">
 
@@ -12,4 +16,8 @@
 
 <img src="assets/connect-panel-v5.svg" alt="Connect With Me" width="100%">
 
-&nbsp;&nbsp;&nbsp;&nbsp;<a href="mailto:wasimmoammar@gmail.com"><img alt="wasimmoammar@gmail.com" src="assets/btn-email-v5.svg" height="56"></a> <a href="https://www.facebook.com/waseem.r.moammar/"><img alt="Facebook" src="assets/btn-facebook-v5.svg" height="56"></a> <a href="https://www.instagram.com/w6___sem/?hl=ar"><img alt="Instagram" src="assets/btn-instagram-v5.svg" height="56"></a>
+<div align="center">
+
+<a href="mailto:wasimmoammar@gmail.com"><img alt="wasimmoammar@gmail.com" src="assets/btn-email-v5.svg" height="56"></a> <a href="https://www.facebook.com/waseem.r.moammar/"><img alt="Facebook" src="assets/btn-facebook-v5.svg" height="56"></a> <a href="https://www.instagram.com/w6___sem/?hl=ar"><img alt="Instagram" src="assets/btn-instagram-v5.svg" height="56"></a>
+
+</div>
