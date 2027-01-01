@@ -23,7 +23,7 @@
 <a href="https://github.com/w6sim?tab=repositories"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/featured-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/featured-light.svg">
-  <img alt="Featured Projects: Itqan — مركز إتقان, a complete Arabic training-centre platform built with Laravel" src="assets/featured-light.svg" width="100%">
+  <img alt="Featured Projects: Itqan — منصة إتقان, a complete Arabic educational platform built with Laravel" src="assets/featured-light.svg" width="100%">
 </picture></a>
 
 <picture>
