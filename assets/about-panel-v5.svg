@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-label="About Me">
+<defs><linearGradient id="panel" x1="0" y1="0" x2="1" y2="0.4"><stop offset="0" stop-color="#0a1e35"/><stop offset="0.6" stop-color="#0d2745"/><stop offset="1" stop-color="#103152"/></linearGradient></defs><rect x="6" y="6" width="1188" height="178" rx="16" fill="url(#panel)" stroke="#2e5747" stroke-width="1.5"/>
+<rect x="54" y="16" width="7" height="28" rx="3.5" fill="#3e9b72"/><text x="76" y="42" font-family="Segoe UI, -apple-system, Arial, sans-serif" font-size="30" font-weight="700" fill="#FFFFFF">About Me</text><line x1="54" y1="60" x2="1146" y2="60" stroke="#2e5747" stroke-width="1.5"/>
+<text x="54" y="104" font-family="Segoe UI, -apple-system, Arial, sans-serif" font-size="20" fill="#c9d1d9">Computer Systems Engineer and Full-Stack Web Developer. I build complete Arabic web</text>
+<text x="54" y="136" font-family="Segoe UI, -apple-system, Arial, sans-serif" font-size="20" fill="#c9d1d9">platforms with <tspan font-weight="700">Laravel</tspan> — from database design and server-side security to calm, responsive</text>
+<text x="54" y="168" font-family="Segoe UI, -apple-system, Arial, sans-serif" font-size="20" fill="#c9d1d9">interfaces that work on phone, tablet and laptop.</text>
+</svg>
