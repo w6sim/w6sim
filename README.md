@@ -12,12 +12,12 @@
 
 ![GitHub Stats: 10 Public Repositories, PHP Top Language, Laravel Main Framework, Full-Stack Backend + Frontend](assets/stats-light.svg#gh-light-mode-only)![GitHub Stats: 10 Public Repositories, PHP Top Language, Laravel Main Framework, Full-Stack Backend + Frontend](assets/stats-dark.svg#gh-dark-mode-only)
 
-[![Featured Projects: Itqan — منصة إتقان, a complete Arabic educational platform built with Laravel](assets/featured-light.svg#gh-light-mode-only)](https://github.com/w6sim?tab=repositories#gh-light-mode-only)[![Featured Projects: Itqan — منصة إتقان, a complete Arabic educational platform built with Laravel](assets/featured-dark.svg#gh-dark-mode-only)](https://github.com/w6sim?tab=repositories#gh-dark-mode-only)
+[![Featured Projects: Itqan — منصة إتقان, a complete Arabic educational platform built with Laravel](assets/featured-light-v6.svg#gh-light-mode-only)](https://github.com/w6sim?tab=repositories#gh-light-mode-only)[![Featured Projects: Itqan — منصة إتقان, a complete Arabic educational platform built with Laravel](assets/featured-dark-v6.svg#gh-dark-mode-only)](https://github.com/w6sim?tab=repositories#gh-dark-mode-only)
 
 ![Connect With Me](assets/connect-light.svg#gh-light-mode-only)![Connect With Me](assets/connect-dark.svg#gh-dark-mode-only)
 
 <div align="center">
 
-<a href="mailto:wasimmoammar@gmail.com"><img alt="wasimmoammar@gmail.com" src="assets/btn-email-v5.svg" height="56"></a> <a href="https://www.facebook.com/waseem.r.moammar/"><img alt="Facebook" src="assets/btn-facebook-v5.svg" height="56"></a> <a href="https://www.instagram.com/w6___sem/?hl=ar"><img alt="Instagram" src="assets/btn-instagram-v5.svg" height="56"></a>
+[![wasimmoammar@gmail.com](assets/btn-email-light-v6.svg#gh-light-mode-only)](mailto:wasimmoammar@gmail.com#gh-light-mode-only)[![wasimmoammar@gmail.com](assets/btn-email-dark-v6.svg#gh-dark-mode-only)](mailto:wasimmoammar@gmail.com#gh-dark-mode-only) [![Facebook: waseem.r.moammar](assets/btn-facebook-light-v6.svg#gh-light-mode-only)](https://www.facebook.com/waseem.r.moammar/#gh-light-mode-only)[![Facebook: waseem.r.moammar](assets/btn-facebook-dark-v6.svg#gh-dark-mode-only)](https://www.facebook.com/waseem.r.moammar/#gh-dark-mode-only) [![Instagram: @w6___sem](assets/btn-instagram-light-v6.svg#gh-light-mode-only)](https://www.instagram.com/w6___sem/?hl=ar#gh-light-mode-only)[![Instagram: @w6___sem](assets/btn-instagram-dark-v6.svg#gh-dark-mode-only)](https://www.instagram.com/w6___sem/?hl=ar#gh-dark-mode-only)
 
 </div>
