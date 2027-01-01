@@ -1,8 +1,10 @@
 <img src="assets/banner.svg" alt="ENG Wasim Rafat Moammar — Computer Systems Engineer | Full-Stack Web Developer" width="100%">
 
-<img src="assets/about-panel-v5.svg" alt="About Me: Computer Systems Engineer and Full-Stack Web Developer building complete Arabic web platforms with Laravel" width="100%">
+## About Me
 
-<img src="assets/stack-panel-v5.svg" alt="Technical Stack" width="100%">
+Computer Systems Engineer and Full-Stack Web Developer. I build complete Arabic web platforms with **Laravel** — from database design and server-side security to calm, responsive interfaces that work on phone, tablet and laptop.
+
+## Technical Stack
 
 <div align="center">
 
@@ -10,11 +12,20 @@
 
 </div>
 
-<img src="assets/stats-panel-v5.svg" alt="GitHub Stats: 10 Public Repositories, PHP Top Language, Laravel Main Framework, Full-Stack Backend + Frontend" width="100%">
+## GitHub Stats
 
-<a href="https://github.com/w6sim?tab=repositories"><img src="assets/featured-panel-v5.svg" alt="Featured Projects: Itqan — منصة إتقان, a complete Arabic educational platform built with Laravel" width="100%"></a>
+| **10** — Public Repositories | **PHP** — Top Language |
+| :---: | :---: |
+| **Laravel** — Main Framework | **Full-Stack** — Backend + Frontend |
 
-<img src="assets/connect-panel-v5.svg" alt="Connect With Me" width="100%">
+## Featured Projects
+
+| Project | Description |
+| --- | --- |
+| **Itqan — منصة إتقان** | A complete Arabic educational platform built with Laravel: student, engineer, HR and admin dashboards, Moodle-style learning, online exams, attendance, fees and payments, certificates with QR verification, complaints and Excel reports — secured server-side with 2FA and role permissions.<br><sub>PHP · Laravel · MySQL · Blade · JavaScript</sub> |
+| **ecommerce-website · blog · portfolio-rtl** | Store, blog and RTL portfolio projects — plus admin-hub, exam system and more in [my repositories](https://github.com/w6sim?tab=repositories). |
+
+## Connect With Me
 
 <div align="center">
 
