@@ -21,9 +21,9 @@
 </picture>
 
 <a href="https://github.com/w6sim?tab=repositories"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/featured-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/featured-light.svg">
-  <img alt="Featured Projects: Itqan — منصة إتقان, a complete Arabic educational platform built with Laravel" src="assets/featured-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/featured-dark-v2.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/featured-light-v2.svg">
+  <img alt="Featured Projects: Itqan — منصة إتقان, a complete Arabic educational platform built with Laravel" src="assets/featured-light-v2.svg" width="100%">
 </picture></a>
 
 <picture>
